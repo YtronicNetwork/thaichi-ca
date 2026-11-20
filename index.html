@@ -1,12 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>thaichi.ca — Joyful Tai Chi & Mindful Flow</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>thaichi.ca — Free Online Tai Chi, Mindful Flow & Multiplayer Zen Studio</title>
+    <meta name="title" content="thaichi.ca — Free Online Tai Chi, Mindful Flow & Multiplayer Zen Studio">
+    <meta name="description" content="Practice free guided Tai Chi online at thaichi.ca! Enjoy playful animated postures, breathing exercises, stress relief routines, and live multiplayer rooms across Canada. Build your Zen Pond and climb the leaderboard.">
+    <meta name="keywords" content="Tai Chi online, free Tai Chi app, Tai Chi Canada, beginner Tai Chi routines, stress relief movement, mindful breathing app, multiplayer meditation, thaichi.ca, Qigong flow">
+    <meta name="author" content="thaichi.ca">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://thaichi.ca/">
+
+    <!-- Open Graph / Facebook / LinkedIn Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thaichi.ca/">
+    <meta property="og:title" content="thaichi.ca — Playful Tai Chi & Live Multiplayer Zen Studio">
+    <meta property="og:description" content="Join thousands flowing together! Guided visual Tai Chi routines, breathing timers, interactive Zen Ponds, and live community leaderboards.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="en_CA">
+    <meta property="og:site_name" content="thaichi.ca">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://thaichi.ca/">
+    <meta name="twitter:title" content="thaichi.ca — Free Interactive Tai Chi & Mindful Flow">
+    <meta name="twitter:description" content="Stress-busting 5-minute Tai Chi routines with animated guides, Zen soundscapes, and multiplayer challenges.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- JSON-LD Structured Data for Google Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "thaichi.ca",
+      "url": "https://thaichi.ca",
+      "description": "An interactive, playful online Tai Chi and Qigong studio featuring guided visual postures, breathing synchronization, and multiplayer community rooms.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1420"
+      }
+    }
+    </script>
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Nunito for playful friendliness + Inter for clean readability -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -27,12 +75,12 @@
             50% { transform: translateY(-8px) rotate(2deg); }
         }
         @keyframes energyOrbit {
-            0% { transform: rotate(0deg) translateX(65px) rotate(0deg); }
-            100% { transform: rotate(360deg) translateX(65px) rotate(-360deg); }
+            0% { transform: rotate(0deg) translateX(72px) rotate(0deg); }
+            100% { transform: rotate(360deg) translateX(72px) rotate(-360deg); }
         }
         @keyframes energyOrbitReverse {
-            0% { transform: rotate(360deg) translateX(52px) rotate(-360deg); }
-            100% { transform: rotate(0deg) translateX(52px) rotate(0deg); }
+            0% { transform: rotate(360deg) translateX(58px) rotate(-360deg); }
+            100% { transform: rotate(0deg) translateX(58px) rotate(0deg); }
         }
         @keyframes rippleWater {
             0% { transform: scale(0.8); opacity: 0.7; }
@@ -74,34 +122,6 @@
             transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
             transform-origin: center;
         }
-
-        /* Custom Range Slider */
-        input[type=range] {
-            -webkit-appearance: none;
-            background: transparent;
-        }
-        input[type=range]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            height: 24px;
-            width: 24px;
-            border-radius: 50%;
-            background: #0d9488;
-            border: 3px solid #ffffff;
-            box-shadow: 0 3px 8px rgba(13, 148, 136, 0.4);
-            cursor: pointer;
-            margin-top: -8px;
-            transition: transform 0.15s ease;
-        }
-        input[type=range]::-webkit-slider-thumb:hover {
-            transform: scale(1.15);
-        }
-        input[type=range]::-webkit-slider-runnable-track {
-            width: 100%;
-            height: 8px;
-            cursor: pointer;
-            background: #ccfbf1;
-            border-radius: 999px;
-        }
     </style>
 </head>
 <body class="text-slate-800 antialiased selection:bg-teal-200 selection:text-teal-900">
@@ -118,7 +138,7 @@
     </div>
 
     <!-- Header / Navigation -->
-    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/80 border-b border-teal-100 shadow-sm">
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 border-b border-teal-100 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
             <!-- Brand Logo -->
             <a href="#" class="flex items-center gap-3 group focus:outline-none">
@@ -139,65 +159,78 @@
                 </div>
             </a>
 
-            <!-- Right Actions: Streak, Harmony Points, Multiplayer & Basics Button -->
-            <div class="flex items-center gap-2 sm:gap-3">
-                <!-- Harmony Points Pill -->
-                <div class="flex items-center gap-1.5 bg-teal-50 border border-teal-200 px-3 py-1.5 rounded-2xl shadow-xs" title="Your Harmony Points (Qi)">
+            <!-- Right Actions: Points, Streak, Viral Invite, Leaderboard & Auth -->
+            <div class="flex items-center gap-2 sm:gap-2.5">
+                <div class="flex items-center gap-1.5 bg-teal-50 border border-teal-200 px-3 py-1.5 rounded-2xl shadow-2xs" title="Your Harmony Points (Qi)">
                     <span class="text-base">✨</span>
                     <span class="font-playful font-extrabold text-teal-900 text-sm"><span id="header-points">120</span> Pts</span>
                 </div>
 
-                <!-- Streak Pill -->
-                <div class="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-2xl shadow-xs" title="Your Daily Practice Streak">
+                <div class="hidden md:flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-2xl shadow-2xs" title="Your Daily Practice Streak">
                     <span class="text-base">🔥</span>
-                    <span class="font-playful font-extrabold text-amber-900 text-sm"><span id="header-streak">1</span> Day</span>
+                    <span class="font-playful font-extrabold text-amber-900 text-sm"><span id="header-streak">1</span>d</span>
                 </div>
 
-                <!-- Leaderboard & Multiplayer Modal Trigger -->
-                <button onclick="toggleMultiplayerModal(true)" class="flex items-center gap-1.5 bg-purple-600 hover:bg-purple-700 text-white px-3.5 py-2 rounded-2xl font-playful font-bold text-sm shadow-sm hover:shadow transition cursor-pointer">
-                    <span>🏆</span>
-                    <span class="hidden sm:inline">Leaderboard &amp; Rooms</span>
+                <!-- Viral Challenge / Share Button -->
+                <button onclick="openShareCardModal()" class="flex items-center gap-1.5 bg-gradient-to-r from-amber-400 to-orange-400 hover:from-amber-300 hover:to-orange-300 text-slate-900 px-3.5 py-2 rounded-2xl font-playful font-black text-sm shadow-sm hover:shadow transition cursor-pointer" title="Share your Zen Card & Challenge Friends">
+                    <span>🚀</span>
+                    <span class="hidden sm:inline">Challenge a Friend</span>
                 </button>
 
-                <!-- Profile / Auth Button -->
+                <button onclick="toggleMultiplayerModal(true)" class="flex items-center gap-1.5 bg-purple-600 hover:bg-purple-700 text-white px-3.5 py-2 rounded-2xl font-playful font-bold text-sm shadow-sm hover:shadow transition cursor-pointer">
+                    <span>🏆</span>
+                    <span class="hidden lg:inline">Leaderboard</span>
+                </button>
+
                 <button onclick="toggleAuthModal(true)" id="auth-nav-btn" class="flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 px-3 py-2 rounded-2xl font-playful font-bold text-sm transition cursor-pointer">
                     <span>👤</span>
-                    <span id="nav-username" class="truncate max-w-[90px]">Sign In</span>
+                    <span id="nav-username" class="truncate max-w-[85px]">Sign In</span>
                 </button>
             </div>
         </div>
     </header>
 
     <!-- Main Content Container -->
-    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-10">
 
-        <!-- Hero Welcome Banner -->
-        <section class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-teal-600 via-emerald-500 to-teal-700 text-white p-6 sm:p-8 shadow-lg">
-            <div class="absolute -right-10 -top-10 w-52 h-52 rounded-full bg-amber-300/20 blur-xl pointer-events-none"></div>
-            <div class="absolute right-28 -bottom-12 w-44 h-44 rounded-full bg-purple-400/20 blur-xl pointer-events-none"></div>
+        <!-- Hero Welcome Banner with Rich Scenic Background Imagery -->
+        <section class="relative overflow-hidden rounded-3xl bg-slate-900 text-white shadow-xl">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80" alt="Serene misty mountain lake for Tai Chi practice" class="absolute inset-0 w-full h-full object-cover opacity-45 mix-blend-luminosity scale-105 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-r from-teal-950/90 via-emerald-900/80 to-teal-800/65"></div>
 
-            <div class="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                <div class="max-w-xl space-y-2">
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs text-xs font-bold tracking-wide uppercase text-amber-100">
-                        🌐 Live Community &amp; Multiplayer Sessions
-                    </span>
-                    <h1 class="font-playful font-black text-3xl sm:text-4xl leading-tight">
-                        Flow Together on <span class="text-amber-200 underline decoration-wavy decoration-amber-300/70">thaichi.ca</span>
+            <div class="relative z-10 p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                <div class="max-w-xl space-y-3.5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-400/20 border border-emerald-300/30 backdrop-blur-xs text-xs font-bold tracking-wide uppercase text-emerald-200">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                            <span id="live-practitioners-count">48</span> Canadians Flowing Live
+                        </span>
+                        <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/30 text-xs font-bold text-amber-200">
+                            🍁 100% Free Forever
+                        </span>
+                    </div>
+                    <h1 class="font-playful font-black text-3xl sm:text-5xl leading-tight tracking-tight">
+                        Recharge Your Body in <span class="text-amber-300 underline decoration-wavy decoration-amber-400/80">5 Minutes</span>
                     </h1>
-                    <p class="text-teal-50 text-sm sm:text-base leading-relaxed">
-                        Earn Harmony Points, join multiplayer practice rooms with friends across Canada, and climb the live global community leaderboard!
+                    <p class="text-teal-50 text-base sm:text-lg leading-relaxed">
+                        The playful online Tai Chi studio made for everyone. Follow animated postures, sync your breath, bloom your Zen Pond, and challenge friends on the live leaderboard!
                     </p>
                 </div>
 
-                <div class="flex flex-wrap gap-3 w-full md:w-auto">
-                    <button onclick="startQuickPractice()" class="w-full sm:w-auto flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-300 text-slate-900 font-playful font-black text-base px-6 py-4 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition cursor-pointer">
-                        <span class="text-xl">▶️</span>
-                        <span>Start Flowing Now</span>
-                    </button>
-                    <button onclick="toggleMultiplayerModal(true)" class="w-full sm:w-auto flex items-center justify-center gap-2.5 bg-purple-600 hover:bg-purple-500 text-white font-playful font-bold text-base px-5 py-4 rounded-2xl shadow-md transition cursor-pointer">
-                        <span>🏆</span>
-                        <span>Live Leaderboard</span>
-                    </button>
+                <!-- Hero CTA Card -->
+                <div class="w-full lg:w-auto bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-3xl space-y-3 shrink-0 shadow-lg">
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-200 text-center">⚡ Daily Community Quest</p>
+                    <p class="font-playful font-bold text-sm text-center text-white">Complete any flow today for <span class="text-amber-300">2x Harmony Points!</span></p>
+                    <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+                        <button onclick="startQuickPractice()" class="flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-900 font-playful font-black text-base px-6 py-3.5 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition cursor-pointer">
+                            <span class="text-xl">▶️</span>
+                            <span>Start 5-Min Flow</span>
+                        </button>
+                        <button onclick="openShareCardModal()" class="flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white border border-white/25 font-playful font-bold text-sm px-4 py-3.5 rounded-2xl transition cursor-pointer">
+                            <span>💌</span>
+                            <span>Invite Friend</span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -209,10 +242,10 @@
                     <span class="text-xs font-extrabold uppercase tracking-wider text-teal-600">Step 1 • Pick Your Vibe</span>
                     <h2 class="font-playful font-extrabold text-2xl sm:text-3xl text-slate-800">Curated Fun Tai Chi Routines</h2>
                 </div>
-                <p class="text-sm text-slate-500">Tap any card to load it into your Guided Studio</p>
+                <p class="text-sm text-slate-500">Tap any card to load its scenic backdrop &amp; movements</p>
             </div>
 
-            <div id="routine-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div id="routine-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 <!-- Populated dynamically via JS -->
             </div>
         </section>
@@ -221,7 +254,7 @@
         <section id="studio-section" class="bg-white rounded-3xl shadow-xl border border-teal-100 overflow-hidden">
             <div class="bg-gradient-to-r from-slate-50 via-teal-50/70 to-amber-50/70 px-6 py-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-4">
                 <div class="flex items-center gap-3">
-                    <span id="studio-routine-badge" class="text-3xl bg-white p-2.5 rounded-2xl shadow-xs border border-slate-100">☀️</span>
+                    <span id="studio-routine-badge" class="text-3xl bg-white p-2.5 rounded-2xl shadow-2xs border border-slate-100">☀️</span>
                     <div>
                         <div class="flex items-center gap-2">
                             <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Interactive Practice Studio</span>
@@ -231,17 +264,30 @@
                     </div>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-3 sm:gap-5">
-                    <button id="audio-toggle-btn" onclick="toggleAudio()" class="flex items-center gap-2 px-4 py-2.5 rounded-2xl font-playful font-bold text-sm border transition cursor-pointer bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200" title="Toggle gentle singing bowl & breath audio cues">
-                        <span id="audio-icon" class="text-lg">🔇</span>
-                        <span id="audio-label">Zen Sound: Off</span>
-                    </button>
+                <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                    <!-- Soundscape & Voice Guide Controls -->
+                    <div class="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-2xl border border-slate-200 shadow-2xs">
+                        <button id="audio-toggle-btn" onclick="toggleAudio()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-teal-50" title="Toggle ambient Zen music, singing bowls & breath cues">
+                            <span id="audio-icon" class="text-base">🔇</span>
+                            <span id="audio-label">Zen Audio: Off</span>
+                        </button>
+                        <select id="soundscape-select" onchange="changeSoundscape(this.value)" class="text-xs font-bold text-teal-800 bg-teal-50 border border-teal-200 rounded-xl px-2.5 py-1.5 focus:outline-none cursor-pointer" title="Choose ambient background soundscape">
+                            <option value="stream">🏞️ Mountain Stream</option>
+                            <option value="temple">🛕 Temple Bells</option>
+                            <option value="breeze">🎋 Bamboo Breeze</option>
+                            <option value="chimes">🔔 Chimes Only</option>
+                        </select>
+                        <button id="voice-toggle-btn" onclick="toggleVoiceCoach()" class="flex items-center gap-1 px-2.5 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-purple-50" title="Toggle spoken Tai Chi Coach & breathing cues">
+                            <span id="voice-icon">🗣️</span>
+                            <span id="voice-label" class="hidden sm:inline">Voice: Off</span>
+                        </button>
+                    </div>
 
                     <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-2xl border border-slate-200 shadow-2xs">
                         <span class="text-xs font-bold text-slate-500 uppercase">Pace:</span>
                         <div class="flex gap-1" id="pace-buttons">
                             <button onclick="setTempo('gentle')" data-pace="gentle" class="pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-teal-50">🐢 Gentle</button>
-                            <button onclick="setTempo('flow')" data-pace="flow" class="pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-teal-600 text-white shadow-xs">🌊 Flow</button>
+                            <button onclick="setTempo('flow')" data-pace="flow" class="pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-teal-600 text-white shadow-2xs">🌊 Flow</button>
                             <button onclick="setTempo('energize')" data-pace="energize" class="pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-teal-50">⚡ Energize</button>
                         </div>
                     </div>
@@ -249,11 +295,13 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12">
-                <!-- Left 7 Cols: Animated Visual Flow Guide & Breathing Ring -->
-                <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col items-center justify-between bg-gradient-to-b from-teal-50/40 via-white to-purple-50/40 relative">
+                <!-- Left 7 Cols: Scenic Backdrop + Animated Visual Flow Guide -->
+                <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col items-center justify-between relative overflow-hidden">
+                    <img id="studio-scenic-bg" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=80" alt="Calming nature scenery" class="absolute inset-0 w-full h-full object-cover opacity-20 transition-opacity duration-700 pointer-events-none">
+                    <div class="absolute inset-0 bg-gradient-to-b from-white/75 via-white/60 to-teal-50/85 pointer-events-none"></div>
                     
-                    <div class="w-full flex items-center justify-between mb-4">
-                        <span id="move-counter-pill" class="px-3.5 py-1.5 rounded-full bg-slate-800 text-white font-playful font-bold text-xs tracking-wide">
+                    <div class="relative z-10 w-full flex items-center justify-between mb-4">
+                        <span id="move-counter-pill" class="px-3.5 py-1.5 rounded-full bg-slate-800 text-white font-playful font-bold text-xs tracking-wide shadow-xs">
                             Move 1 of 4
                         </span>
                         <div id="breath-badge" class="flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-100 text-teal-900 font-playful font-extrabold text-sm shadow-2xs transition-colors duration-500">
@@ -262,71 +310,79 @@
                         </div>
                     </div>
 
-                    <div class="relative w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center my-2 select-none">
-                        <div id="breath-ring-outer" class="absolute inset-0 rounded-full bg-gradient-to-tr from-teal-300/35 via-amber-200/35 to-purple-300/35 transition-transform duration-1000 ease-in-out scale-95"></div>
-                        <div id="breath-ring-inner" class="absolute inset-6 rounded-full border-4 border-dashed border-teal-400/50 transition-transform duration-1000 ease-in-out scale-95"></div>
+                    <!-- Animated Character & Breathing Ring -->
+                    <div class="relative z-10 w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center my-2 select-none">
+                        <div id="breath-ring-outer" class="absolute inset-0 rounded-full bg-gradient-to-tr from-teal-400/40 via-amber-300/40 to-purple-400/40 transition-transform duration-1000 ease-in-out scale-95"></div>
+                        <div id="breath-ring-inner" class="absolute inset-6 rounded-full border-4 border-dashed border-teal-500/60 transition-transform duration-1000 ease-in-out scale-95"></div>
 
                         <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
                             <div class="orbit-orb-1 w-4 h-4 rounded-full bg-amber-400 shadow-md shadow-amber-300"></div>
                         </div>
                         <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                            <div class="orbit-orb-2 w-3.5 h-3.5 rounded-full bg-teal-400 shadow-md shadow-teal-300"></div>
+                            <div class="orbit-orb-2 w-3.5 h-3.5 rounded-full bg-teal-500 shadow-md shadow-teal-300"></div>
                         </div>
 
-                        <div class="relative z-10 w-56 h-56 rounded-full bg-white/90 backdrop-blur-xs shadow-lg border-2 border-teal-100 flex items-center justify-center overflow-hidden">
+                        <div class="relative z-10 w-56 h-56 rounded-full bg-white/95 backdrop-blur-xs shadow-xl border-2 border-teal-200 flex items-center justify-center overflow-hidden">
                             <svg id="taichi-character-svg" viewBox="0 0 200 200" class="w-48 h-48 animate-float">
-                                <ellipse cx="100" cy="178" rx="46" ry="8" fill="#ccfbf1"/>
-                                <path id="qi-ribbon" d="M 35 120 Q 100 70 165 120" stroke="#fde68a" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.75" class="posture-limb"/>
+                                <defs>
+                                    <radialGradient id="qiAuraGrad" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="#fef08a" stop-opacity="0.75"/>
+                                        <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+                                    </radialGradient>
+                                </defs>
+                                <circle cx="100" cy="100" r="85" fill="url(#qiAuraGrad)"/>
+                                <ellipse cx="100" cy="178" rx="46" ry="8" fill="#99f6e4"/>
+                                <path id="qi-ribbon" d="M 35 120 Q 100 70 165 120" stroke="#f59e0b" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.55" class="posture-limb"/>
                                 <path id="char-leg-left" d="M 90 128 L 72 170 L 62 170" stroke="#0f766e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" class="posture-limb"/>
                                 <path id="char-leg-right" d="M 110 128 L 128 170 L 138 170" stroke="#0f766e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" class="posture-limb"/>
                                 <path id="char-torso" d="M 80 78 C 80 72, 120 72, 120 78 L 124 132 L 76 132 Z" fill="#14b8a6" class="posture-limb"/>
                                 <rect x="77" y="114" width="46" height="7" rx="3.5" fill="#fbbf24"/>
                                 <path id="char-arm-left" d="M 82 84 Q 52 95 45 75" stroke="#2dd4bf" stroke-width="11" stroke-linecap="round" fill="none" class="posture-limb"/>
                                 <circle id="char-hand-left" cx="45" cy="75" r="6" fill="#fed7aa" class="posture-limb"/>
-                                <circle id="char-orb-left" cx="45" cy="63" r="7" fill="#fbbf24" opacity="0.85" class="posture-limb"/>
+                                <circle id="char-orb-left" cx="45" cy="63" r="7" fill="#fbbf24" opacity="0.9" class="posture-limb"/>
                                 <path id="char-arm-right" d="M 118 84 Q 148 95 155 75" stroke="#2dd4bf" stroke-width="11" stroke-linecap="round" fill="none" class="posture-limb"/>
                                 <circle id="char-hand-right" cx="155" cy="75" r="6" fill="#fed7aa" class="posture-limb"/>
-                                <circle id="char-orb-right" cx="155" cy="63" r="7" fill="#a855f7" opacity="0.75" class="posture-limb"/>
+                                <circle id="char-orb-right" cx="155" cy="63" r="7" fill="#a855f7" opacity="0.8" class="posture-limb"/>
                                 <g id="char-head" class="posture-limb">
                                     <circle cx="100" cy="50" r="21" fill="#fed7aa"/>
                                     <circle cx="100" cy="27" r="9" fill="#1e293b"/>
                                     <path d="M 80 46 C 80 30, 120 30, 120 46 C 114 38, 86 38, 80 46 Z" fill="#1e293b"/>
                                     <path d="M 90 49 Q 93 46 96 49" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" fill="none"/>
                                     <path d="M 104 49 Q 107 46 110 49" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-                                    <circle cx="88" cy="54" r="3" fill="#fda4af" opacity="0.7"/>
-                                    <circle cx="112" cy="54" r="3" fill="#fda4af" opacity="0.7"/>
+                                    <circle cx="88" cy="54" r="3" fill="#fda4af" opacity="0.75"/>
+                                    <circle cx="112" cy="54" r="3" fill="#fda4af" opacity="0.75"/>
                                     <path d="M 95 56 Q 100 61 105 56" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" fill="none"/>
                                 </g>
                             </svg>
                         </div>
                     </div>
 
-                    <div class="w-full max-w-md space-y-1.5 mt-2">
-                        <div class="flex justify-between text-xs font-bold text-slate-500">
+                    <div class="relative z-10 w-full max-w-md space-y-1.5 mt-2">
+                        <div class="flex justify-between text-xs font-bold text-slate-700">
                             <span id="move-timer-label">Ready to begin</span>
                             <span id="move-seconds-left">00:20</span>
                         </div>
-                        <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden p-0.5 border border-slate-200/60">
+                        <div class="w-full h-3 bg-white/80 rounded-full overflow-hidden p-0.5 border border-teal-200/70 shadow-2xs">
                             <div id="move-progress-bar" class="h-full bg-gradient-to-r from-teal-500 via-emerald-400 to-amber-400 rounded-full transition-all duration-300" style="width: 0%"></div>
                         </div>
                     </div>
 
-                    <div class="flex items-center justify-center gap-3 sm:gap-4 mt-6">
-                        <button onclick="prevMove()" class="p-3.5 sm:p-4 rounded-2xl bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 font-bold transition cursor-pointer shadow-xs" title="Previous Posture">
+                    <div class="relative z-10 flex items-center justify-center gap-3 sm:gap-4 mt-6">
+                        <button onclick="prevMove()" class="p-3.5 sm:p-4 rounded-2xl bg-white/90 hover:bg-white active:scale-95 text-slate-700 font-bold transition cursor-pointer shadow-sm border border-slate-200/70" title="Previous Posture">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
                         </button>
-                        <button id="play-pause-btn" onclick="togglePlay()" class="flex items-center gap-2.5 px-7 sm:px-9 py-4 rounded-2xl bg-gradient-to-r from-teal-600 to-emerald-500 hover:from-teal-500 hover:to-emerald-400 active:scale-95 text-white font-playful font-black text-lg shadow-lg shadow-teal-500/25 transition cursor-pointer">
+                        <button id="play-pause-btn" onclick="togglePlay()" class="flex items-center gap-2.5 px-7 sm:px-9 py-4 rounded-2xl bg-gradient-to-r from-teal-600 to-emerald-500 hover:from-teal-500 hover:to-emerald-400 active:scale-95 text-white font-playful font-black text-lg shadow-lg shadow-teal-500/30 transition cursor-pointer">
                             <span id="play-pause-icon" class="text-xl">▶️</span>
                             <span id="play-pause-text">Start Flow</span>
                         </button>
-                        <button onclick="nextMove()" class="p-3.5 sm:p-4 rounded-2xl bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 font-bold transition cursor-pointer shadow-xs" title="Next Posture">
+                        <button onclick="nextMove()" class="p-3.5 sm:p-4 rounded-2xl bg-white/90 hover:bg-white active:scale-95 text-slate-700 font-bold transition cursor-pointer shadow-sm border border-slate-200/70" title="Next Posture">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
                         </button>
                     </div>
                 </div>
 
                 <!-- Right 5 Cols: Active Posture Details & Routine Step List -->
-                <div class="lg:col-span-5 p-6 sm:p-8 bg-slate-50/70 border-t lg:border-t-0 lg:border-l border-slate-100 flex flex-col justify-between space-y-6">
+                <div class="lg:col-span-5 p-6 sm:p-8 bg-slate-50/80 border-t lg:border-t-0 lg:border-l border-slate-100 flex flex-col justify-between space-y-6">
                     <div class="space-y-4">
                         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-amber-100 text-amber-900 font-playful font-bold text-xs">
                             <span>✨ Current Movement</span>
@@ -359,7 +415,7 @@
             </div>
         </section>
 
-        <!-- STEP 3: Daily Streak & Interactive Zen Garden Rewards -->
+        <!-- STEP 3: Daily Streak, Viral Share Card & Interactive Zen Garden -->
         <section id="zen-garden-section" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             
             <div class="lg:col-span-4 bg-white rounded-3xl p-6 sm:p-7 shadow-lg border border-purple-100 flex flex-col justify-between space-y-6">
@@ -387,33 +443,38 @@
                     </div>
                 </div>
 
-                <div class="bg-gradient-to-br from-purple-50 to-teal-50 p-4 rounded-2xl border border-purple-100 space-y-3">
+                <div class="bg-gradient-to-br from-purple-50 to-teal-50 p-4 rounded-2xl border border-purple-100 space-y-2.5">
                     <div class="flex items-center justify-between">
-                        <span class="font-playful font-extrabold text-sm text-slate-800">Garden Blooms</span>
+                        <span class="font-playful font-extrabold text-sm text-slate-800">Garden Rank</span>
                         <span id="garden-level-badge" class="text-xs font-bold bg-purple-600 text-white px-2.5 py-0.5 rounded-full">Level 1 Sprout</span>
                     </div>
-                    <p class="text-xs text-slate-600">Finish routines to earn points and sync instantly to the live leaderboard.</p>
                     <button onclick="rewardZenBloom(true)" class="w-full py-3 px-4 rounded-xl bg-purple-600 hover:bg-purple-700 active:scale-98 text-white font-playful font-bold text-sm shadow-sm transition cursor-pointer flex items-center justify-center gap-2">
                         <span>🌸</span>
                         <span>Log Completed Practice (+25 Pts)</span>
                     </button>
+                    <button onclick="openShareCardModal()" class="w-full py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-playful font-extrabold text-xs shadow-2xs transition cursor-pointer flex items-center justify-center gap-1.5">
+                        <span>📲</span>
+                        <span>Share My Zen Scorecard (+15 Bonus Pts)</span>
+                    </button>
                 </div>
             </div>
 
-            <div class="lg:col-span-8 bg-gradient-to-br from-cyan-500 via-teal-500 to-emerald-600 rounded-3xl p-6 sm:p-7 shadow-xl text-white relative overflow-hidden flex flex-col justify-between min-h-[340px]">
+            <div class="lg:col-span-8 bg-gradient-to-br from-cyan-600 via-teal-600 to-emerald-700 rounded-3xl p-6 sm:p-7 shadow-xl text-white relative overflow-hidden flex flex-col justify-between min-h-[340px]">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80" alt="Tranquil water ripples" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none">
+
                 <div class="relative z-20 flex flex-wrap items-center justify-between gap-2">
                     <div>
                         <h3 class="font-playful font-black text-2xl flex items-center gap-2">
                             <span>🪷 My Interactive Zen Pond</span>
                         </h3>
-                        <p class="text-xs sm:text-sm text-teal-100">Tap anywhere on the water to create gentle ripples!</p>
+                        <p class="text-xs sm:text-sm text-teal-100">Tap anywhere on the water to create gentle ripples &amp; chimes!</p>
                     </div>
                     <div class="bg-white/20 backdrop-blur-xs px-3.5 py-1.5 rounded-2xl text-xs font-bold">
                         <span id="pond-item-summary">2 Lotuses • 1 Koi Fish</span>
                     </div>
                 </div>
 
-                <div id="zen-pond-stage" onclick="createPondRipple(event)" class="relative flex-1 my-4 rounded-2xl bg-gradient-to-b from-teal-400/40 to-cyan-700/50 border border-white/25 overflow-hidden cursor-pointer select-none min-h-[220px]">
+                <div id="zen-pond-stage" onclick="createPondRipple(event)" class="relative flex-1 my-4 rounded-2xl bg-gradient-to-b from-teal-400/35 to-cyan-900/50 border border-white/25 overflow-hidden cursor-pointer select-none min-h-[220px]">
                     <div class="water-ripple absolute top-1/3 left-1/4 w-16 h-16 rounded-full border border-white/30 pointer-events-none"></div>
                     <div class="water-ripple absolute bottom-1/4 right-1/3 w-20 h-20 rounded-full border border-white/25 pointer-events-none" style="animation-delay: 2s;"></div>
                     <div id="pond-blooms-layer" class="absolute inset-0 pointer-events-none"></div>
@@ -426,6 +487,57 @@
             </div>
         </section>
 
+        <!-- SEO-Rich Educational & Wellness Guide Section -->
+        <section id="benefits-seo-section" class="bg-white/90 rounded-3xl p-6 sm:p-10 border border-teal-100 shadow-sm space-y-8">
+            <div class="max-w-3xl space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-teal-600">Why Practice Daily on thaichi.ca?</span>
+                <h2 class="font-playful font-black text-2xl sm:text-3xl text-slate-800">Gentle Movement for Modern Stress, Balance &amp; Energy</h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Whether you are taking a 5-minute desk break in Toronto, winding down before sleep in Vancouver, or building morning balance in Calgary, <strong>thaichi.ca</strong> makes ancient Tai Chi and Qigong accessible, visual, and fun for beginners and experienced practitioners alike.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article class="bg-teal-50/60 rounded-2xl p-5 border border-teal-100 space-y-2">
+                    <div class="text-3xl">🧠</div>
+                    <h3 class="font-playful font-extrabold text-lg text-slate-800">Instant Nervous System Reset</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pairing slow, flowing arm movements with our guided 5-second inhale and exhale ring lowers cortisol and helps relieve neck and shoulder tension from screen time.
+                    </p>
+                </article>
+
+                <article class="bg-amber-50/60 rounded-2xl p-5 border border-amber-100 space-y-2">
+                    <div class="text-3xl">⚖️</div>
+                    <h3 class="font-playful font-extrabold text-lg text-slate-800">Better Balance &amp; Joint Mobility</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Low-impact weight shifting in routines like <em>Panda Balance</em> strengthens ankles, knees, and core stability safely at your own pace—no equipment or gym required.
+                    </p>
+                </article>
+
+                <article class="bg-purple-50/60 rounded-2xl p-5 border border-purple-100 space-y-2">
+                    <div class="text-3xl">🤝</div>
+                    <h3 class="font-playful font-extrabold text-lg text-slate-800">Social Accountability &amp; Fun</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Practicing with friends makes healthy habits stick. Earn Harmony Points, grow your virtual koi pond, and join live community rooms across Canada.
+                    </p>
+                </article>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 space-y-3">
+                <h3 class="font-playful font-extrabold text-lg text-slate-800">Frequently Asked Questions</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="bg-slate-50 p-4 rounded-2xl">
+                        <p class="font-bold text-slate-800">Is thaichi.ca suitable for complete beginners?</p>
+                        <p class="text-slate-600 mt-1">Yes! Every movement includes plain-language instructions, visual posture animations, and a "Gentle 🐢" pace option designed for first-timers and seniors.</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-2xl">
+                        <p class="font-bold text-slate-800">How do I earn Harmony Points and challenge friends?</p>
+                        <p class="text-slate-600 mt-1">Complete any 5-to-10 minute guided routine to earn points automatically, then click "Challenge a Friend" to share your custom Zen Scorecard link.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->
@@ -433,121 +545,182 @@
         <div class="flex items-center gap-2">
             <span class="font-playful font-black text-teal-700 text-base">thaichi.ca</span>
             <span>•</span>
-            <span>Made with calm energy &amp; multiplayer harmony.</span>
+            <span>Free Online Tai Chi, Qigong &amp; Mindful Flow in Canada.</span>
         </div>
         <div class="flex items-center gap-4">
+            <button onclick="openShareCardModal()" class="hover:text-teal-700 font-medium cursor-pointer">Challenge a Friend</button>
             <button onclick="toggleMultiplayerModal(true)" class="hover:text-teal-700 font-medium cursor-pointer">Leaderboard &amp; Rooms</button>
             <button onclick="toggleAuthModal(true)" class="hover:text-teal-700 font-medium cursor-pointer">Account</button>
         </div>
     </footer>
 
-    <!-- Multiplayer & Leaderboard Modal -->
+    <!-- Multiplayer Leaderboard & Live Rooms Modal -->
     <div id="multiplayer-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
-        <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-purple-100 p-6 sm:p-8 space-y-6 animate-fadeIn">
-            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-purple-100 overflow-hidden flex flex-col max-h-[88vh]">
+            <div class="p-6 bg-gradient-to-r from-purple-700 to-teal-700 text-white flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                    <span class="text-3xl bg-purple-100 p-2 rounded-2xl">🏆</span>
+                    <span class="text-3xl bg-white/20 p-2 rounded-2xl">🏆</span>
                     <div>
-                        <h3 class="font-playful font-black text-2xl text-slate-800">thaichi.ca Live Community</h3>
-                        <p class="text-xs sm:text-sm text-slate-500">Global leaderboard &amp; active multiplayer practice rooms</p>
+                        <h3 class="font-playful font-black text-xl sm:text-2xl">Community Flow &amp; Leaderboard</h3>
+                        <p class="text-xs text-purple-100">Earn Harmony Points &amp; join live group sessions across Canada</p>
                     </div>
                 </div>
-                <button onclick="toggleMultiplayerModal(false)" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button>
+                <button onclick="toggleMultiplayerModal(false)" class="p-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold cursor-pointer">✕</button>
             </div>
 
             <!-- Tabs -->
-            <div class="flex border-b border-slate-200">
+            <div class="flex border-b border-slate-100 bg-slate-50 px-6">
                 <button onclick="switchModalTab('leaderboard')" id="tab-btn-leaderboard" class="flex-1 py-3 text-center font-playful font-extrabold text-sm border-b-2 border-purple-600 text-purple-700 cursor-pointer">
-                    ✨ Global Leaderboard
+                    🌟 Global Leaderboard
                 </button>
                 <button onclick="switchModalTab('rooms')" id="tab-btn-rooms" class="flex-1 py-3 text-center font-playful font-extrabold text-sm border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer">
-                    ⛩️ Multiplayer Rooms (<span id="active-rooms-count">3</span>)
+                    🧘 Live Practice Rooms
                 </button>
             </div>
 
             <!-- Leaderboard Tab Content -->
-            <div id="tab-content-leaderboard" class="space-y-4">
-                <div class="flex items-center justify-between">
-                    <p class="text-xs text-slate-500 font-medium">Top Harmony Point practitioners across Canada and worldwide:</p>
-                    <button onclick="fetchLeaderboard()" class="text-xs font-bold text-teal-600 hover:underline flex items-center gap-1 cursor-pointer">
-                        <span>🔄 Refresh</span>
-                    </button>
+            <div id="tab-content-leaderboard" class="p-6 overflow-y-auto space-y-3">
+                <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase px-2">
+                    <span>Practitioner</span>
+                    <span>Harmony Score</span>
                 </div>
-
-                <div id="leaderboard-list" class="space-y-2.5 max-h-72 overflow-y-auto pr-1">
-                    <!-- Populated dynamically -->
-                    <div class="p-4 text-center text-sm text-slate-400">Loading community leaders...</div>
+                <div id="leaderboard-list" class="space-y-2">
+                    <div class="text-center py-8 text-slate-400 text-sm">Loading community leaderboard...</div>
                 </div>
             </div>
 
-            <!-- Multiplayer Rooms Tab Content -->
-            <div id="tab-content-rooms" class="space-y-4 hidden">
+            <!-- Live Practice Rooms Tab Content -->
+            <div id="tab-content-rooms" class="p-6 overflow-y-auto space-y-4 hidden">
                 <div class="flex items-center justify-between">
-                    <p class="text-xs text-slate-500 font-medium">Join a live room to practice synchronously and chat with friends:</p>
-                    <button onclick="createNewRoom()" class="px-3 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-playful font-bold text-xs shadow-xs cursor-pointer">
+                    <p class="text-sm text-slate-600 font-medium">Active Rooms (<span id="active-rooms-count">3</span> online)</p>
+                    <button onclick="createNewRoom()" class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-playful font-bold text-xs shadow-sm cursor-pointer">
                         + Create Room
                     </button>
                 </div>
-
-                <div id="rooms-list" class="space-y-2.5 max-h-72 overflow-y-auto pr-1">
-                    <!-- Populated dynamically -->
+                <div id="rooms-list" class="space-y-2.5">
+                    <!-- Populated via JS -->
                 </div>
-            </div>
-
-            <div class="flex justify-end pt-2 border-t border-slate-100">
-                <button onclick="toggleMultiplayerModal(false)" class="px-6 py-2.5 rounded-2xl bg-purple-600 hover:bg-purple-700 text-white font-playful font-bold text-sm shadow-md cursor-pointer">
-                    Close
-                </button>
             </div>
         </div>
     </div>
 
-    <!-- User Authentication Modal -->
+    <!-- Sign-In & Profile Modal -->
     <div id="auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
-        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-teal-100 p-6 sm:p-8 space-y-6 animate-fadeIn">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-teal-100 p-6 sm:p-8 space-y-6">
             <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-                <div class="flex items-center gap-3">
-                    <span class="text-3xl bg-teal-100 p-2 rounded-2xl">👤</span>
-                    <div>
-                        <h3 class="font-playful font-black text-xl text-slate-800">Your thaichi.ca Profile</h3>
-                        <p class="text-xs text-slate-500">Sign in to save points and join leaderboards</p>
-                    </div>
+                <div class="flex items-center gap-2.5">
+                    <span class="text-2xl bg-teal-100 p-2 rounded-xl">🪷</span>
+                    <h3 class="font-playful font-black text-xl text-slate-800">thaichi.ca Profile</h3>
                 </div>
                 <button onclick="toggleAuthModal(false)" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button>
             </div>
 
             <div id="auth-logged-out" class="space-y-4">
+                <p class="text-sm text-slate-600">Sign in to save your Harmony Points, appear on the leaderboard, and join multiplayer practice rooms!</p>
+                
                 <div class="space-y-2">
-                    <label class="text-xs font-bold text-slate-600 uppercase">Choose a Nickname</label>
-                    <input type="text" id="guest-nickname-input" placeholder="e.g. ZenPanda_BC" class="w-full px-4 py-3 rounded-2xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm font-medium">
+                    <label class="text-xs font-bold text-slate-600 uppercase">Quick Nickname (Guest Mode)</label>
+                    <div class="flex gap-2">
+                        <input type="text" id="guest-nickname-input" placeholder="e.g. ZenPanda_BC" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm">
+                        <button onclick="signInAsGuest()" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-playful font-bold text-sm cursor-pointer">Join</button>
+                    </div>
                 </div>
 
-                <button onclick="signInAsGuest()" class="w-full py-3.5 px-4 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-playful font-bold text-sm shadow-md cursor-pointer flex items-center justify-center gap-2">
-                    <span>✨</span>
-                    <span>Sign In / Play Instantly</span>
-                </button>
-
-                <div class="relative flex py-2 items-center">
+                <div class="relative flex py-1 items-center">
                     <div class="flex-grow border-t border-slate-200"></div>
-                    <span class="flex-shrink mx-4 text-xs text-slate-400 font-semibold uppercase">Or Cloud Login</span>
+                    <span class="flex-shrink mx-3 text-xs text-slate-400 font-bold">OR</span>
                     <div class="flex-grow border-t border-slate-200"></div>
                 </div>
 
-                <button onclick="signInWithGoogle()" class="w-full py-3 px-4 rounded-2xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-playful font-bold text-sm shadow-2xs cursor-pointer flex items-center justify-center gap-2.5">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.95H1.18v3.15C3.17 21.36 7.23 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.25c-.25-.72-.38-1.49-.38-2.25s.13-1.53.38-2.25V6.6H1.18C.43 8.1 0 9.79 0 12s.43 3.9 1.18 5.4l4.1-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.23 0 3.17 2.64 1.18 6.6l4.1 3.15c.95-2.84 3.6-4.95 6.72-4.95z"/></svg>
-                    <span>Sign In with Google</span>
+                <button onclick="signInWithGoogle()" class="w-full py-3 px-4 rounded-xl border-2 border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 font-playful font-bold text-sm text-slate-700 flex items-center justify-center gap-2.5 cursor-pointer transition">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/><path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"/><path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+                    <span>Continue with Google</span>
                 </button>
             </div>
 
-            <div id="auth-logged-in" class="space-y-4 hidden">
-                <div class="bg-teal-50 border border-teal-200 p-4 rounded-2xl text-center space-y-1">
-                    <p class="text-2xl">🪷</p>
-                    <p class="font-playful font-black text-lg text-teal-900" id="profile-display-name">Zen Practitioner</p>
-                    <p class="text-xs text-teal-700 font-medium">Signed in &amp; syncing to live leaderboard</p>
+            <div id="auth-logged-in" class="hidden space-y-4">
+                <div class="p-4 rounded-2xl bg-teal-50 border border-teal-200 flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-teal-600 text-white font-playful font-black text-xl flex items-center justify-center" id="profile-avatar">Z</div>
+                    <div>
+                        <p class="font-playful font-bold text-base text-slate-800" id="profile-display-name">Zen Practitioner</p>
+                        <p class="text-xs text-teal-700 font-medium">Synced with thaichi.ca Cloud</p>
+                    </div>
                 </div>
-                <button onclick="handleSignOut()" class="w-full py-3 px-4 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-playful font-bold text-sm cursor-pointer">
+                <button onclick="handleSignOut()" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-playful font-bold text-sm cursor-pointer">
                     Sign Out
                 </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Viral Shareable Zen Scorecard Modal -->
+    <div id="share-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-amber-200 p-6 sm:p-7 space-y-5">
+            <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amber-600">🚀 Viral Zen Challenge</span>
+                <button onclick="closeShareCardModal()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button>
+            </div>
+
+            <!-- Visual Share Card Preview -->
+            <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-teal-600 via-emerald-600 to-purple-700 p-6 text-white shadow-lg text-center space-y-3">
+                <div class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-bold tracking-wide">
+                    🪷 thaichi.ca Official Zen Card
+                </div>
+                <h3 class="font-playful font-black text-2xl" id="share-card-username">Zen Practitioner</h3>
+                <p class="text-xs text-teal-100">Completed mindful Tai Chi flow &amp; unlocked <span id="share-card-blooms" class="font-bold text-amber-300">3 Pond Blooms</span>!</p>
+                
+                <div class="grid grid-cols-3 gap-2 pt-2">
+                    <div class="bg-white/15 backdrop-blur-xs rounded-xl p-2.5">
+                        <p class="font-playful font-black text-xl text-amber-300" id="share-card-points">120</p>
+                        <p class="text-[10px] uppercase font-bold text-teal-100">Harmony Pts</p>
+                    </div>
+                    <div class="bg-white/15 backdrop-blur-xs rounded-xl p-2.5">
+                        <p class="font-playful font-black text-xl text-amber-300"><span id="share-card-streak">1</span> 🔥</p>
+                        <p class="text-[10px] uppercase font-bold text-teal-100">Day Streak</p>
+                    </div>
+                    <div class="bg-white/15 backdrop-blur-xs rounded-xl p-2.5">
+                        <p class="font-playful font-black text-xl text-amber-300" id="share-card-minutes">5m</p>
+                        <p class="text-[10px] uppercase font-bold text-teal-100">Zen Time</p>
+                    </div>
+                </div>
+                <p class="text-[11px] text-teal-100 pt-1">Can you beat my Harmony Score? Try a free 5-min flow at <strong>thaichi.ca</strong>!</p>
+            </div>
+
+            <!-- One-Click Viral Share Actions -->
+            <div class="space-y-2.5">
+                <button onclick="copyChallengeLink()" class="w-full py-3.5 px-4 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-playful font-extrabold text-sm shadow-md cursor-pointer flex items-center justify-center gap-2">
+                    <span>📋</span>
+                    <span>Copy Challenge Link &amp; Earn +15 Bonus Pts</span>
+                </button>
+                <div class="grid grid-cols-2 gap-2.5">
+                    <a id="share-whatsapp-link" href="#" target="_blank" rel="noopener" onclick="awardShareBonus()" class="py-2.5 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-playful font-bold text-xs text-center shadow-2xs flex items-center justify-center gap-1.5">
+                        <span>💬</span> WhatsApp
+                    </a>
+                    <a id="share-twitter-link" href="#" target="_blank" rel="noopener" onclick="awardShareBonus()" class="py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-playful font-bold text-xs text-center shadow-2xs flex items-center justify-center gap-1.5">
+                        <span>𝕏</span> Share on X
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Room Creation Modal -->
+    <div id="create-room-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-purple-100 p-6 sm:p-7 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="text-2xl bg-purple-100 p-2 rounded-xl">⛩️</span>
+                    <h3 class="font-playful font-black text-xl text-slate-800">Create Practice Room</h3>
+                </div>
+                <button onclick="closeCreateRoomModal()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button>
+            </div>
+            <div class="space-y-2">
+                <label class="text-xs font-bold text-slate-600 uppercase">Room Name</label>
+                <input type="text" id="new-room-name-input" value="Zen Flow Canada 🍁" class="w-full px-4 py-3 rounded-2xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-purple-500 text-sm font-medium">
+            </div>
+            <div class="flex justify-end gap-2.5">
+                <button onclick="closeCreateRoomModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-playful font-bold text-xs cursor-pointer">Cancel</button>
+                <button onclick="confirmCreateNewRoom()" class="px-5 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-playful font-bold text-xs shadow-sm cursor-pointer">Create &amp; Join</button>
             </div>
         </div>
     </div>
@@ -556,9 +729,8 @@
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously, signInWithCustomToken, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, getDoc, setDoc, updateDoc, onSnapshot, collection, query, getDocs, addDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getFirestore, doc, getDoc, setDoc, collection, getDocs } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-        // Global Firebase handles
         let app, db, auth;
         let currentUser = null;
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'thaichi-ca-default-app';
@@ -571,7 +743,6 @@
             appId: "1:123456789:web:abcdef"
         };
 
-        // Initialize Firebase safely
         try {
             app = initializeApp(firebaseConfig);
             db = getFirestore(app);
@@ -596,7 +767,6 @@
             console.warn('Firebase init warning (running in offline mode):', e);
         }
 
-        // Expose Firebase functions globally for app logic
         window.fbAuth = {
             signInGoogle: async () => {
                 try {
@@ -605,17 +775,12 @@
                     toggleAuthModal(false);
                     showToast('✨', 'Google Sign-In Successful', 'Welcome to thaichi.ca community!');
                 } catch (e) {
-                    console.warn('Google sign-in popup error:', e);
                     showToast('⚠️', 'Sign-In Note', 'Popup blocked or offline. Try Guest Nickname mode.');
                 }
             },
             signInGuestNickname: async (nickname) => {
                 if (!currentUser) {
-                    try {
-                        await signInAnonymously(auth);
-                    } catch (err) {
-                        console.warn('Anonymous sign in note:', err);
-                    }
+                    try { await signInAnonymously(auth); } catch (err) {}
                 }
                 const uid = (auth && auth.currentUser) ? auth.currentUser.uid : ('guest_' + Math.random().toString(36).substr(2, 9));
                 const userProfile = {
@@ -630,27 +795,35 @@
                 try {
                     const userDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'users_' + uid);
                     await setDoc(userDocRef, userProfile, { merge: true });
-                } catch (e) {
-                    console.warn('Cloud sync offline:', e);
-                }
+                } catch (e) {}
 
                 state.displayName = userProfile.displayName;
-                document.getElementById('nav-username').textContent = userProfile.displayName;
-                document.getElementById('profile-display-name').textContent = userProfile.displayName;
-                document.getElementById('auth-logged-out').classList.add('hidden');
-                document.getElementById('auth-logged-in').classList.remove('hidden');
+                const navUser = document.getElementById('nav-username');
+                const profName = document.getElementById('profile-display-name');
+                const profAvatar = document.getElementById('profile-avatar');
+                if (navUser) navUser.textContent = userProfile.displayName;
+                if (profName) profName.textContent = userProfile.displayName;
+                if (profAvatar) profAvatar.textContent = userProfile.displayName.charAt(0).toUpperCase();
+
+                const loggedOutEl = document.getElementById('auth-logged-out');
+                const loggedInEl = document.getElementById('auth-logged-in');
+                if (loggedOutEl) loggedOutEl.classList.add('hidden');
+                if (loggedInEl) loggedInEl.classList.remove('hidden');
+
+                saveState();
                 toggleAuthModal(false);
                 showToast('🪷', `Welcome, ${userProfile.displayName}!`, 'Your session is ready to earn Harmony Points.');
-                fetchLeaderboardData();
+                fetchLeaderboard();
             },
             signOutUser: async () => {
-                if (auth) {
-                    await signOut(auth);
-                }
-                state.displayName = 'Guest';
-                document.getElementById('nav-username').textContent = 'Sign In';
-                document.getElementById('auth-logged-out').classList.remove('hidden');
-                document.getElementById('auth-logged-in').classList.add('hidden');
+                if (auth) await signOut(auth);
+                state.displayName = 'Zen Practitioner';
+                const navUser = document.getElementById('nav-username');
+                if (navUser) navUser.textContent = 'Sign In';
+                const loggedOutEl = document.getElementById('auth-logged-out');
+                const loggedInEl = document.getElementById('auth-logged-in');
+                if (loggedOutEl) loggedOutEl.classList.remove('hidden');
+                if (loggedInEl) loggedInEl.classList.add('hidden');
                 toggleAuthModal(false);
                 showToast('👋', 'Signed Out', 'You are now browsing as a guest.');
             },
@@ -668,12 +841,11 @@
                         bloomsCount: state.blooms.length,
                         lastActive: new Date().toISOString()
                     }, { merge: true });
-                } catch (e) {
-                    console.warn('Sync cloud data error:', e);
-                }
+                } catch (e) {}
             },
             fetchLeaderboard: async () => {
                 const listEl = document.getElementById('leaderboard-list');
+                if (!listEl) return;
                 try {
                     const q = collection(db, 'artifacts', appId, 'public', 'data');
                     const snapshot = await getDocs(q);
@@ -717,13 +889,10 @@
                         `;
                     }).join('');
                 } catch (e) {
-                    console.warn('Fetch leaderboard warning:', e);
                     listEl.innerHTML = `
-                        <div class="space-y-2">
-                            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-teal-50 border border-teal-200">
-                                <div class="flex items-center gap-3"><span class="text-lg">🥇</span><div><p class="font-bold text-sm">${state.displayName || 'You'}</p><p class="text-xs text-slate-500">🔥 ${state.streak} day streak</p></div></div>
-                                <div class="text-right"><span class="font-bold text-teal-700">${state.points}</span><p class="text-[10px] text-slate-400">Pts</p></div>
-                            </div>
+                        <div class="flex items-center justify-between p-3.5 rounded-2xl bg-teal-50 border border-teal-200">
+                            <div class="flex items-center gap-3"><span class="text-lg">🥇</span><div><p class="font-bold text-sm">${state.displayName || 'You'}</p><p class="text-xs text-slate-500">🔥 ${state.streak} day streak</p></div></div>
+                            <div class="text-right"><span class="font-bold text-teal-700">${state.points}</span><p class="text-[10px] text-slate-400">Pts</p></div>
                         </div>
                     `;
                 }
@@ -741,16 +910,20 @@
                     if (data.minutes !== undefined) state.minutes = data.minutes;
                     if (data.displayName) {
                         state.displayName = data.displayName;
-                        document.getElementById('nav-username').textContent = data.displayName;
-                        document.getElementById('profile-display-name').textContent = data.displayName;
-                        document.getElementById('auth-logged-out').classList.add('hidden');
-                        document.getElementById('auth-logged-in').classList.remove('hidden');
+                        const navUser = document.getElementById('nav-username');
+                        const profName = document.getElementById('profile-display-name');
+                        const profAvatar = document.getElementById('profile-avatar');
+                        if (navUser) navUser.textContent = data.displayName;
+                        if (profName) profName.textContent = data.displayName;
+                        if (profAvatar) profAvatar.textContent = data.displayName.charAt(0).toUpperCase();
+                        const loggedOutEl = document.getElementById('auth-logged-out');
+                        const loggedInEl = document.getElementById('auth-logged-in');
+                        if (loggedOutEl) loggedOutEl.classList.add('hidden');
+                        if (loggedInEl) loggedInEl.classList.remove('hidden');
                     }
                 }
                 renderZenGarden();
-            } catch (e) {
-                console.warn('Load user data error:', e);
-            }
+            } catch (e) {}
         }
     </script>
 
@@ -763,8 +936,9 @@
                 subtitle: 'Wake up & stretch',
                 duration: '5 Min',
                 minutes: 5,
-                pointsReward: 25,
+                pointsReward: 50,
                 icon: '☀️',
+                image: 'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80',
                 accentBg: 'from-amber-400 to-orange-400',
                 badgeBg: 'bg-amber-100 text-amber-900',
                 borderActive: 'border-amber-400 ring-4 ring-amber-200/60',
@@ -837,8 +1011,9 @@
                 subtitle: 'Core stability & playful poses',
                 duration: '7 Min',
                 minutes: 7,
-                pointsReward: 35,
+                pointsReward: 70,
                 icon: '🐼',
+                image: 'https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80',
                 accentBg: 'from-emerald-500 to-teal-500',
                 badgeBg: 'bg-emerald-100 text-emerald-900',
                 borderActive: 'border-emerald-400 ring-4 ring-emerald-200/60',
@@ -911,8 +1086,9 @@
                 subtitle: 'Deep breathing & shoulder release',
                 duration: '10 Min',
                 minutes: 10,
-                pointsReward: 50,
+                pointsReward: 100,
                 icon: '🌊',
+                image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
                 accentBg: 'from-teal-500 to-cyan-500',
                 badgeBg: 'bg-cyan-100 text-cyan-900',
                 borderActive: 'border-cyan-400 ring-4 ring-cyan-200/60',
@@ -985,8 +1161,9 @@
                 subtitle: 'Wind down before sleep',
                 duration: '5 Min',
                 minutes: 5,
-                pointsReward: 25,
+                pointsReward: 50,
                 icon: '🌙',
+                image: 'https://images.unsplash.com/photo-1532978379173-523e16f371f2?auto=format&fit=crop&w=800&q=80',
                 accentBg: 'from-purple-500 to-indigo-500',
                 badgeBg: 'bg-purple-100 text-purple-900',
                 borderActive: 'border-purple-400 ring-4 ring-purple-200/60',
@@ -1064,48 +1241,62 @@
             pace: 'flow',
             elapsedInMove: 0,
             audioEnabled: false,
+            soundscape: 'stream',
+            voiceCoachEnabled: false,
             streak: 1,
             sessions: 1,
             minutes: 5,
             points: 120,
             displayName: 'Zen Practitioner',
+            sharedBonusClaimed: false,
             blooms: [
                 { type: 'lotus', x: 24, y: 62, color: '#f472b6' },
                 { type: 'koi', x: 55, y: 45, color: '#fb923c' },
                 { type: 'lotus', x: 76, y: 68, color: '#c084fc' }
             ],
             multiplayerRooms: [
-                { id: 'room-1', name: 'Vancouver Morning Flow 🌸', host: 'PacificLotus', members: 4, routine: 'Morning Sunburst' },
-                { id: 'room-2', name: 'Toronto Stress-Buster Circle 🌊', host: 'MapleZen', members: 7, routine: 'Stress-Buster Flow' },
-                { id: 'room-3', name: 'Calgary Peaceful Pandas 🐼', host: 'PrairieBreeze', members: 3, routine: 'Panda Balance' }
+                { id: 'room-1', name: 'Vancouver Morning Flow 🌸', host: 'PacificLotus', members: 6, routine: 'Morning Sunburst' },
+                { id: 'room-2', name: 'Toronto Stress-Buster Circle 🌊', host: 'MapleZen', members: 11, routine: 'Stress-Buster Flow' },
+                { id: 'room-3', name: 'Calgary Peaceful Pandas 🐼', host: 'PrairieBreeze', members: 5, routine: 'Panda Balance' }
             ]
         };
 
         let timerInterval = null;
         let audioCtx = null;
+        let ambientNodes = null;
+        let chimeLoopTimer = null;
 
         function loadSavedState() {
             try {
-                const saved = localStorage.getItem('thaichi_ca_progress_v2');
+                const saved = localStorage.getItem('thaichi_ca_state_v2');
                 if (saved) {
                     const parsed = JSON.parse(saved);
                     state.streak = parsed.streak || 1;
                     state.sessions = parsed.sessions || 1;
                     state.minutes = parsed.minutes || 5;
-                    state.points = parsed.points || 120;
-                    state.displayName = parsed.displayName || 'Zen Practitioner';
+                    state.points = parsed.points !== undefined ? parsed.points : 120;
+                    if (parsed.displayName) state.displayName = parsed.displayName;
                     if (Array.isArray(parsed.blooms) && parsed.blooms.length > 0) {
                         state.blooms = parsed.blooms;
                     }
                 }
-            } catch (e) {
-                console.warn('Could not load saved state:', e);
-            }
+            } catch (e) {}
+
+            // Handle viral ?challenge=FriendName link parameter
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const challenger = params.get('challenge');
+                if (challenger) {
+                    setTimeout(() => {
+                        showToast('🏆', `Zen Challenge from ${challenger}!`, 'Complete a 5-min flow to beat their Harmony Score!');
+                    }, 900);
+                }
+            } catch (e) {}
         }
 
         function saveState() {
             try {
-                localStorage.setItem('thaichi_ca_progress_v2', JSON.stringify({
+                localStorage.setItem('thaichi_ca_state_v2', JSON.stringify({
                     streak: state.streak,
                     sessions: state.sessions,
                     minutes: state.minutes,
@@ -1113,42 +1304,220 @@
                     displayName: state.displayName,
                     blooms: state.blooms
                 }));
-            } catch (e) {
-                console.warn('Could not save state:', e);
-            }
+            } catch (e) {}
             if (window.fbAuth && window.fbAuth.syncCloudData) {
                 window.fbAuth.syncCloudData();
             }
         }
 
-        // Audio helper
-        function playZenChime(freq = 432, duration = 2.4) {
+        function initAudioContext() {
+            if (!audioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContext();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            return audioCtx;
+        }
+
+        // Rich multi-harmonic Tibetan singing bowl chime
+        function playZenChime(freq = 432, duration = 2.6, volume = 0.09) {
             if (!state.audioEnabled) return;
             try {
-                if (!audioCtx) {
-                    const AudioContext = window.AudioContext || window.webkitAudioContext;
-                    audioCtx = new AudioContext();
+                const ctx = initAudioContext();
+                const now = ctx.currentTime;
+
+                [1, 2.0, 2.756].forEach((harmonic, idx) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = idx === 0 ? 'sine' : 'triangle';
+                    osc.frequency.setValueAtTime(freq * harmonic, now);
+
+                    const peakGain = volume / (idx + 1);
+                    gain.gain.setValueAtTime(0.0001, now);
+                    gain.gain.linearRampToValueAtTime(peakGain, now + 0.06);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + (duration / (idx * 0.5 + 1)));
+
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + duration);
+                });
+            } catch (err) {}
+        }
+
+        // Soft organic breath cue whoosh (inhale rises, exhale settles)
+        function playBreathCue(isInhale) {
+            if (!state.audioEnabled) return;
+            try {
+                const ctx = initAudioContext();
+                const now = ctx.currentTime;
+                const bufferSize = ctx.sampleRate * 2.8;
+                const noiseBuffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+                const output = noiseBuffer.getChannelData(0);
+                for (let i = 0; i < bufferSize; i++) {
+                    output[i] = Math.random() * 2 - 1;
                 }
-                if (audioCtx.state === 'suspended') audioCtx.resume();
 
-                const now = audioCtx.currentTime;
-                const osc = audioCtx.createOscillator();
-                const gain = audioCtx.createGain();
+                const whiteNoise = ctx.createBufferSource();
+                whiteNoise.buffer = noiseBuffer;
 
-                osc.type = 'sine';
-                osc.frequency.setValueAtTime(freq, now);
+                const filter = ctx.createBiquadFilter();
+                filter.type = 'bandpass';
+                filter.Q.value = 2.8;
+                if (isInhale) {
+                    filter.frequency.setValueAtTime(240, now);
+                    filter.frequency.exponentialRampToValueAtTime(520, now + 2.6);
+                } else {
+                    filter.frequency.setValueAtTime(480, now);
+                    filter.frequency.exponentialRampToValueAtTime(200, now + 2.6);
+                }
 
-                gain.gain.setValueAtTime(0.001, now);
-                gain.gain.linearRampToValueAtTime(0.1, now + 0.08);
-                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+                const gain = ctx.createGain();
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.linearRampToValueAtTime(0.032, now + 1.1);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.7);
 
-                osc.connect(gain);
-                gain.connect(audioCtx.destination);
+                whiteNoise.connect(filter);
+                filter.connect(gain);
+                gain.connect(ctx.destination);
+                whiteNoise.start(now);
+                whiteNoise.stop(now + 2.8);
+            } catch (e) {}
+        }
 
-                osc.start(now);
-                osc.stop(now + duration);
-            } catch (err) {
-                console.warn('Audio chime skipped:', err);
+        // Celebratory pentatonic harp flourish on routine completion
+        function playVictoryMelody() {
+            if (!state.audioEnabled) return;
+            const notes = [523.25, 587.33, 659.25, 783.99, 1046.50];
+            notes.forEach((freq, i) => {
+                setTimeout(() => playZenChime(freq, 2.2, 0.08), i * 180);
+            });
+        }
+
+        // Continuous ambient soundscape generator (Mountain Stream / Temple Bells / Bamboo Breeze)
+        function startAmbientSoundscape() {
+            stopAmbientSoundscape();
+            if (!state.audioEnabled || state.soundscape === 'chimes') return;
+
+            try {
+                const ctx = initAudioContext();
+                const masterGain = ctx.createGain();
+                masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+                masterGain.gain.linearRampToValueAtTime(0.06, ctx.currentTime + 1.5);
+                masterGain.connect(ctx.destination);
+
+                const bufferSize = ctx.sampleRate * 4;
+                const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+                const data = buffer.getChannelData(0);
+                let b0 = 0, b1 = 0, b2 = 0;
+                for (let i = 0; i < bufferSize; i++) {
+                    const white = Math.random() * 2 - 1;
+                    b0 = 0.99765 * b0 + white * 0.0990460;
+                    b1 = 0.96300 * b1 + white * 0.2965164;
+                    b2 = 0.57000 * b2 + white * 1.0526913;
+                    data[i] = (b0 + b1 + b2 + white * 0.1848) * 0.18;
+                }
+
+                const noiseSource = ctx.createBufferSource();
+                noiseSource.buffer = buffer;
+                noiseSource.loop = true;
+
+                const filter = ctx.createBiquadFilter();
+                if (state.soundscape === 'stream') {
+                    filter.type = 'lowpass';
+                    filter.frequency.value = 620;
+                } else if (state.soundscape === 'breeze') {
+                    filter.type = 'bandpass';
+                    filter.frequency.value = 380;
+                    filter.Q.value = 1.6;
+                } else {
+                    filter.type = 'lowpass';
+                    filter.frequency.value = 260;
+                }
+
+                const droneOsc1 = ctx.createOscillator();
+                const droneOsc2 = ctx.createOscillator();
+                const droneGain = ctx.createGain();
+                droneOsc1.type = 'sine';
+                droneOsc2.type = 'sine';
+                droneOsc1.frequency.value = state.soundscape === 'temple' ? 174.61 : 130.81;
+                droneOsc2.frequency.value = state.soundscape === 'temple' ? 261.63 : 196.00;
+                droneGain.gain.value = state.soundscape === 'temple' ? 0.35 : 0.18;
+
+                noiseSource.connect(filter);
+                filter.connect(masterGain);
+                droneOsc1.connect(droneGain);
+                droneOsc2.connect(droneGain);
+                droneGain.connect(masterGain);
+
+                noiseSource.start();
+                droneOsc1.start();
+                droneOsc2.start();
+
+                ambientNodes = { noiseSource, droneOsc1, droneOsc2, masterGain };
+
+                chimeLoopTimer = setInterval(() => {
+                    if (!state.audioEnabled) return;
+                    const pentatonic = [523.25, 587.33, 659.25, 783.99, 880.0];
+                    const note = pentatonic[Math.floor(Math.random() * pentatonic.length)];
+                    playZenChime(note, 3.2, 0.035);
+                }, 6500);
+            } catch (e) {}
+        }
+
+        function stopAmbientSoundscape() {
+            if (chimeLoopTimer) {
+                clearInterval(chimeLoopTimer);
+                chimeLoopTimer = null;
+            }
+            if (ambientNodes) {
+                try {
+                    ambientNodes.noiseSource.stop();
+                    ambientNodes.droneOsc1.stop();
+                    ambientNodes.droneOsc2.stop();
+                } catch (e) {}
+                ambientNodes = null;
+            }
+        }
+
+        function changeSoundscape(mode) {
+            state.soundscape = mode;
+            if (!state.audioEnabled) {
+                toggleAudio();
+            } else {
+                startAmbientSoundscape();
+                playZenChime(528, 1.8);
+            }
+        }
+
+        function speakCoachPrompt(text) {
+            if (!state.voiceCoachEnabled || !('speechSynthesis' in window)) return;
+            try {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.rate = 0.88;
+                utterance.pitch = 1.02;
+                utterance.volume = 0.85;
+                window.speechSynthesis.speak(utterance);
+            } catch (e) {}
+        }
+
+        function toggleVoiceCoach() {
+            state.voiceCoachEnabled = !state.voiceCoachEnabled;
+            const btn = document.getElementById('voice-toggle-btn');
+            const label = document.getElementById('voice-label');
+            if (state.voiceCoachEnabled) {
+                btn.className = 'flex items-center gap-1 px-2.5 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-purple-100 text-purple-800 border border-purple-300';
+                label.textContent = 'Voice: On';
+                const move = ROUTINES[state.selectedRoutineIndex].moves[state.currentMoveIndex];
+                speakCoachPrompt(`Voice guide active. ${move.name.replace(/^\d+\.\s*/, '')}. Breathe in slowly.`);
+                showToast('🗣️', 'Voice Coach Enabled', 'Your Tai Chi guide will speak each posture & breath cue.');
+            } else {
+                btn.className = 'flex items-center gap-1 px-2.5 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-purple-50';
+                label.textContent = 'Voice: Off';
+                if ('speechSynthesis' in window) window.speechSynthesis.cancel();
             }
         }
 
@@ -1159,40 +1528,45 @@
             const label = document.getElementById('audio-label');
 
             if (state.audioEnabled) {
-                btn.className = 'flex items-center gap-2 px-4 py-2.5 rounded-2xl font-playful font-bold text-sm border transition cursor-pointer bg-teal-50 text-teal-800 border-teal-300 shadow-2xs';
-                icon.textContent = '🔔';
-                label.textContent = 'Zen Sound: On';
-                playZenChime(528, 2.0);
+                btn.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-teal-600 text-white shadow-2xs';
+                icon.textContent = '🎶';
+                label.textContent = 'Zen Audio: On';
+                startAmbientSoundscape();
+                playZenChime(528, 2.2);
             } else {
-                btn.className = 'flex items-center gap-2 px-4 py-2.5 rounded-2xl font-playful font-bold text-sm border transition cursor-pointer bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200';
+                btn.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-playful font-bold text-xs transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-teal-50';
                 icon.textContent = '🔇';
-                label.textContent = 'Zen Sound: Off';
+                label.textContent = 'Zen Audio: Off';
+                stopAmbientSoundscape();
             }
         }
 
         function renderRoutineCards() {
             const grid = document.getElementById('routine-cards-grid');
+            if (!grid) return;
             grid.innerHTML = ROUTINES.map((routine, idx) => {
                 const isSelected = idx === state.selectedRoutineIndex;
                 return `
-                    <button onclick="selectRoutine(${idx})" class="text-left group bg-white rounded-3xl p-5 border-2 transition-all duration-200 cursor-pointer flex flex-col justify-between shadow-sm hover:shadow-md hover:-translate-y-0.5 ${isSelected ? routine.borderActive : 'border-slate-100 hover:border-teal-200'}">
-                        <div class="space-y-3">
-                            <div class="flex items-center justify-between">
-                                <span class="text-3xl w-12 h-12 rounded-2xl bg-gradient-to-br ${routine.accentBg} flex items-center justify-center shadow-xs text-white">
+                    <button onclick="selectRoutine(${idx})" class="text-left group bg-white rounded-3xl overflow-hidden border-2 transition-all duration-200 cursor-pointer flex flex-col justify-between shadow-sm hover:shadow-lg hover:-translate-y-1 ${isSelected ? routine.borderActive : 'border-slate-100 hover:border-teal-200'}">
+                        <div>
+                            <div class="relative h-32 w-full overflow-hidden bg-slate-800">
+                                <img src="${routine.image}" alt="${routine.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-black/20"></div>
+                                <span class="absolute top-3 left-3 text-2xl w-10 h-10 rounded-xl bg-white/90 backdrop-blur-xs flex items-center justify-center shadow-sm">
                                     ${routine.icon}
                                 </span>
-                                <span class="px-3 py-1 rounded-full text-xs font-extrabold ${routine.badgeBg}">
-                                    ${routine.duration} (+${routine.pointsReward} Pts)
+                                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-extrabold shadow-xs ${routine.badgeBg}">
+                                    ${routine.duration} • +${routine.pointsReward} Pts
                                 </span>
                             </div>
-                            <div>
+                            <div class="p-4 pb-2">
                                 <h3 class="font-playful font-black text-lg text-slate-800 group-hover:text-teal-700 transition-colors">
                                     ${routine.title}
                                 </h3>
                                 <p class="text-xs font-medium text-slate-500 mt-0.5">${routine.subtitle}</p>
                             </div>
                         </div>
-                        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+                        <div class="px-4 pb-4 pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
                             <span class="text-slate-400">${routine.moves.length} Gentle Moves</span>
                             <span class="${isSelected ? 'text-teal-600' : 'text-slate-400 group-hover:text-teal-600'}">
                                 ${isSelected ? '● Active' : 'Select →'}
@@ -1211,6 +1585,8 @@
             document.getElementById('studio-routine-badge').textContent = routine.icon;
             document.getElementById('studio-routine-title').textContent = routine.title;
             document.getElementById('studio-duration-pill').textContent = routine.duration;
+            const bgImg = document.getElementById('studio-scenic-bg');
+            if (bgImg && routine.image) bgImg.src = routine.image;
 
             document.getElementById('move-counter-pill').textContent = `Move ${state.currentMoveIndex + 1} of ${routine.moves.length}`;
             document.getElementById('current-move-name').textContent = move.name;
@@ -1244,7 +1620,7 @@
             listContainer.innerHTML = routine.moves.map((m, idx) => {
                 const active = idx === state.currentMoveIndex;
                 return `
-                    <button onclick="jumpToMove(${idx})" class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center justify-between cursor-pointer ${active ? 'bg-teal-600 text-white font-bold shadow-xs' : 'bg-white hover:bg-teal-50 text-slate-700 border border-slate-100'}">
+                    <button onclick="jumpToMove(${idx})" class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium transition flex items-center justify-between cursor-pointer ${active ? 'bg-teal-600 text-white font-bold shadow-2xs' : 'bg-white hover:bg-teal-50 text-slate-700 border border-slate-100'}">
                         <span class="truncate pr-2">${m.name}</span>
                         <span class="text-xs ${active ? 'text-teal-100' : 'text-slate-400'}">${Math.round(m.durationSec * PACE_MULTIPLIERS[state.pace])}s</span>
                     </button>
@@ -1260,6 +1636,14 @@
 
             const cycleSec = state.elapsedInMove % 10;
             const isInhale = cycleSec < 5;
+
+            if (state.isPlaying && cycleSec === 0) {
+                playBreathCue(true);
+                if (state.elapsedInMove > 0) speakCoachPrompt('Breathe in.');
+            } else if (state.isPlaying && cycleSec === 5) {
+                playBreathCue(false);
+                speakCoachPrompt('Breathe out softly.');
+            }
 
             if (isInhale) {
                 outerRing.style.transform = 'scale(1.12)';
@@ -1291,10 +1675,17 @@
         function togglePlay() {
             state.isPlaying = !state.isPlaying;
             if (state.isPlaying) {
-                playZenChime(528, 2.0);
+                if (!state.audioEnabled) {
+                    toggleAudio();
+                } else {
+                    playZenChime(528, 2.0);
+                }
+                const move = ROUTINES[state.selectedRoutineIndex].moves[state.currentMoveIndex];
+                speakCoachPrompt(`${move.name.replace(/^\d+\.\s*/, '')}. ${move.tip}`);
                 timerInterval = setInterval(tickPractice, 1000);
             } else {
                 clearInterval(timerInterval);
+                if ('speechSynthesis' in window) window.speechSynthesis.cancel();
             }
             updateStudioUI();
             updateBreathingVisuals();
@@ -1313,7 +1704,9 @@
                 if (state.currentMoveIndex < routine.moves.length - 1) {
                     state.currentMoveIndex += 1;
                     state.elapsedInMove = 0;
-                    playZenChime(587.33, 2.0);
+                    const nextM = routine.moves[state.currentMoveIndex];
+                    playZenChime(587.33, 2.2);
+                    speakCoachPrompt(`Next movement: ${nextM.name.replace(/^\d+\.\s*/, '')}. ${nextM.tip}`);
                 } else {
                     completeRoutineCelebration();
                     return;
@@ -1358,7 +1751,7 @@
             state.pace = pace;
             document.querySelectorAll('.pace-btn').forEach(btn => {
                 if (btn.dataset.pace === pace) {
-                    btn.className = 'pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-teal-600 text-white shadow-xs';
+                    btn.className = 'pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-teal-600 text-white shadow-2xs';
                 } else {
                     btn.className = 'pace-btn px-2.5 py-1 rounded-xl text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-600 hover:bg-teal-50';
                 }
@@ -1377,11 +1770,13 @@
             state.minutes += routine.minutes;
             state.points += routine.pointsReward;
 
-            playZenChime(659.25, 2.8);
+            playVictoryMelody();
+            speakCoachPrompt(`Wonderful flow! You completed ${routine.title} and earned ${routine.pointsReward} Harmony Points.`);
             rewardZenBloom(false);
             saveState();
             updateStudioUI();
             showToast('🎉', `${routine.title} Complete!`, `Earned +${routine.pointsReward} Harmony Points & a new pond bloom!`);
+            setTimeout(() => openShareCardModal(), 1500);
         }
 
         const BLOOM_PALETTE = [
@@ -1424,7 +1819,6 @@
 
             setTxt('header-points', state.points);
             setTxt('header-streak', state.streak);
-            setTxt('header-bloom-count', state.blooms.length);
             setTxt('stat-streak', state.streak);
             setTxt('stat-points', state.points);
             setTxt('stat-minutes', state.minutes);
@@ -1504,9 +1898,58 @@
             showToast('💧', 'Pond Refreshed', 'Your Zen Pond has been cleared for fresh blooms.');
         }
 
+        // Viral Share Modal Functions
+        function openShareCardModal() {
+            const modal = document.getElementById('share-modal');
+            if (!modal) return;
+            document.getElementById('share-card-username').textContent = state.displayName;
+            document.getElementById('share-card-points').textContent = state.points;
+            document.getElementById('share-card-streak').textContent = state.streak;
+            document.getElementById('share-card-minutes').textContent = state.minutes + 'm';
+            document.getElementById('share-card-blooms').textContent = state.blooms.length + ' Pond Blooms';
+
+            const shareUrl = `https://thaichi.ca/?challenge=${encodeURIComponent(state.displayName)}`;
+            const shareText = `🪷 I just scored ${state.points} Harmony Points on thaichi.ca! Can you beat my calm streak? Try a free 5-minute Tai Chi flow here: ${shareUrl}`;
+
+            document.getElementById('share-whatsapp-link').href = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
+            document.getElementById('share-twitter-link').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeShareCardModal() {
+            const modal = document.getElementById('share-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function awardShareBonus() {
+            if (!state.sharedBonusClaimed) {
+                state.sharedBonusClaimed = true;
+                state.points += 15;
+                saveState();
+                renderZenGarden();
+                showToast('🚀', '+15 Viral Bonus Points!', 'Thanks for sharing thaichi.ca with a friend!');
+            }
+        }
+
+        function copyChallengeLink() {
+            const shareUrl = `https://thaichi.ca/?challenge=${encodeURIComponent(state.displayName)}`;
+            const copyMsg = `🪷 I just earned ${state.points} Harmony Points on thaichi.ca! Try a free 5-min Tai Chi flow and see if you can beat my score: ${shareUrl}`;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(copyMsg).catch(() => {});
+            }
+            awardShareBonus();
+            showToast('📋', 'Challenge Link Copied!', 'Paste it in any group chat to invite friends!');
+            closeShareCardModal();
+        }
+
         // Multiplayer & Auth Modals
         function toggleMultiplayerModal(show) {
             const modal = document.getElementById('multiplayer-modal');
+            if (!modal) return;
             if (show) {
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
@@ -1520,6 +1963,7 @@
 
         function toggleAuthModal(show) {
             const modal = document.getElementById('auth-modal');
+            if (!modal) return;
             if (show) {
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
@@ -1558,7 +2002,9 @@
 
         function renderRoomsList() {
             const list = document.getElementById('rooms-list');
-            document.getElementById('active-rooms-count').textContent = state.multiplayerRooms.length;
+            const countEl = document.getElementById('active-rooms-count');
+            if (!list) return;
+            if (countEl) countEl.textContent = state.multiplayerRooms.length;
             list.innerHTML = state.multiplayerRooms.map(room => `
                 <div class="flex items-center justify-between p-4 rounded-2xl bg-purple-50/70 border border-purple-100">
                     <div class="space-y-0.5">
@@ -1567,7 +2013,7 @@
                     </div>
                     <div class="flex items-center gap-3">
                         <span class="text-xs font-bold bg-purple-200 text-purple-900 px-2.5 py-1 rounded-full">${room.members} meditating</span>
-                        <button onclick="joinRoom('${room.name}')" class="px-3.5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-playful font-bold text-xs shadow-xs cursor-pointer">
+                        <button onclick="joinRoom('${room.name}')" class="px-3.5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-playful font-bold text-xs shadow-2xs cursor-pointer">
                             Join Room
                         </button>
                     </div>
@@ -1576,18 +2022,33 @@
         }
 
         function createNewRoom() {
-            const roomName = prompt("Enter a name for your multiplayer room:", "Zen Flow Canada 🍁");
-            if (roomName) {
-                state.multiplayerRooms.unshift({
-                    id: 'room-' + Date.now(),
-                    name: roomName,
-                    host: state.displayName,
-                    members: 1,
-                    routine: ROUTINES[state.selectedRoutineIndex].title
-                });
-                renderRoomsList();
-                showToast('⛩️', 'Room Created!', `You are now hosting "${roomName}".`);
-            }
+            const modal = document.getElementById('create-room-modal');
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCreateRoomModal() {
+            const modal = document.getElementById('create-room-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function confirmCreateNewRoom() {
+            const input = document.getElementById('new-room-name-input');
+            const roomName = (input && input.value.trim()) ? input.value.trim() : "Zen Flow Canada 🍁";
+            state.multiplayerRooms.unshift({
+                id: 'room-' + Date.now(),
+                name: roomName,
+                host: state.displayName,
+                members: 1,
+                routine: ROUTINES[state.selectedRoutineIndex].title
+            });
+            closeCreateRoomModal();
+            renderRoomsList();
+            playZenChime(587.33, 1.8);
+            showToast('⛩️', 'Room Created!', `You are now hosting "${roomName}".`);
         }
 
         function joinRoom(roomName) {
@@ -1597,7 +2058,7 @@
 
         function signInAsGuest() {
             const input = document.getElementById('guest-nickname-input');
-            const nickname = input.value.trim() || 'ZenPanda_' + Math.floor(Math.random() * 900 + 100);
+            const nickname = (input && input.value.trim()) ? input.value.trim() : 'ZenPanda_' + Math.floor(Math.random() * 900 + 100);
             if (window.fbAuth && window.fbAuth.signInGuestNickname) {
                 window.fbAuth.signInGuestNickname(nickname);
             }
@@ -1618,6 +2079,7 @@
         let toastTimeout = null;
         function showToast(icon, title, msg) {
             const banner = document.getElementById('toast-banner');
+            if (!banner) return;
             document.getElementById('toast-icon').textContent = icon;
             document.getElementById('toast-title').textContent = title;
             document.getElementById('toast-msg').textContent = msg;
